@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXUS Vendor Dashboard — Manage leads, bookings, revenue, and grow your event business on Pakistan's #1 Event Ecosystem.">
+  <title>NEXUS — Vendor Dashboard</title>
+  <link rel="stylesheet" href="vendor-dashboard.css">
+</head>
+<body>
+
+<div class="db-shell">
+
+  <!-- ============================================================
+       SIDEBAR
+       ============================================================ -->
+  <aside class="db-sidebar" id="db-sidebar">
+
+    <!-- Brand -->
+    <div class="sidebar-brand">
+      <div class="sidebar-logo-mark">N</div>
+      <div class="sidebar-brand-text">
+        <div class="sidebar-brand-name">NEXUS</div>
+        <div class="sidebar-brand-pill">⚡ Vendor Portal</div>
+      </div>
+    </div>
+
+    <!-- Nav -->
+    <nav class="sidebar-nav" id="sidebar-nav">
+
+      <div class="nav-section-label">Main</div>
+
+      <div class="nav-item active" data-panel="overview">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+        <span class="nav-label">Dashboard</span>
+      </div>
+
+      <div class="nav-item" data-panel="leads">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <span class="nav-label">Leads</span>
+        <span class="nav-badge">5</span>
+      </div>
+
+      <div class="nav-item" data-panel="quotes">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
+        <span class="nav-label">Quotes</span>
+      </div>
+
+      <div class="nav-item" data-panel="pipeline">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+        <span class="nav-label">Bookings</span>
+      </div>
+
+      <div class="nav-item" data-panel="calendar">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        <span class="nav-label">Calendar</span>
+      </div>
+
+      <div class="nav-section-label" style="margin-top:8px;">Business</div>
+
+      <div class="nav-item" data-panel="packages">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        <span class="nav-label">Packages</span>
+      </div>
+
+      <div class="nav-item" data-panel="portfolio">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+        <span class="nav-label">Portfolio</span>
+      </div>
+
+      <div class="nav-item" data-panel="reviews">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <span class="nav-label">Reviews</span>
+      </div>
+
+      <div class="nav-item" data-panel="analytics">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+        <span class="nav-label">Analytics</span>
+      </div>
+
+      <div class="nav-section-label" style="margin-top:8px;">Communication</div>
+
+      <div class="nav-item" data-panel="messages">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span class="nav-label">Messages</span>
+        <span class="nav-badge blue">3</span>
+      </div>
+
+      <div class="nav-item" data-panel="payments">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+        <span class="nav-label">Payments</span>
+      </div>
+
+      <div class="nav-item" data-panel="settings">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        <span class="nav-label">Settings</span>
+      </div>
+
+    </nav>
+
+    <!-- Footer -->
+    <div class="sidebar-footer">
+      <div class="sidebar-vendor-card">
+        <div class="vendor-avatar-sm">AK</div>
+        <div class="vendor-info">
+          <div class="vendor-name-sm">Ahmed Karim</div>
+          <div class="vendor-role-sm">Photography Studio</div>
+        </div>
+        <div class="vendor-elite-badge">★ Elite</div>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <div class="db-main">
+
+    <!-- TOP HEADER -->
+    <header class="db-header">
+
+      <div class="header-breadcrumb">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+        NEXUS Vendor &nbsp;/&nbsp; <span id="header-section-title">Dashboard</span>
+      </div>
+
+      <!-- Mobile hamburger -->
+      <button class="header-icon-btn" id="mobile-sidebar-toggle" style="display:none;" aria-label="Toggle Sidebar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+
+      <div class="header-search">
+        <svg class="header-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="header-search-input" placeholder="Search leads, bookings, clients…" aria-label="Search dashboard">
+      </div>
+
+      <div class="header-right">
+
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          Open for Bookings
+        </div>
+
+        <button class="quick-actions-btn" id="header-quick-actions" aria-label="Quick Actions">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          Quick Actions
+        </button>
+
+        <button class="header-icon-btn" id="header-calendar-btn" aria-label="Calendar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </button>
+
+        <button class="header-icon-btn" aria-label="Notifications">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <span class="header-notif-dot"></span>
+        </button>
+
+        <button class="header-icon-btn" id="header-msg-btn" data-panel="messages" aria-label="Messages">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span class="header-msg-count">3</span>
+        </button>
+
+        <div class="header-vendor-avatar" title="Ahmed Karim — Elite Verified">AK</div>
+      </div>
+
+    </header>
+
+    <!-- CONTENT AREA -->
+    <main class="db-content">
+
+      <!-- ============================================================
+           PANEL: OVERVIEW (Dashboard)
+           ============================================================ -->
+      <section class="db-panel active" id="panel-overview">
+
+        <!-- Hero Overview -->
+        <div class="hero-overview" data-reveal>
+          <div class="hero-top">
+            <div>
+              <div class="hero-greeting">Good Morning, Ahmed 👋</div>
+              <div class="hero-sub">Your business generated <strong>PKR 1,25,000</strong> this month. Keep it up — you're in the top 8% of vendors.</div>
+            </div>
+            <div class="hero-date-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Wednesday, 4 June 2026
+            </div>
+          </div>
+
+          <div class="hero-stats-grid">
+            <div class="hero-stat-card">
+              <div class="hero-stat-icon emerald">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <div class="hero-stat-val" data-counter="125000" data-prefix="PKR ">0</div>
+              <div class="hero-stat-label">Monthly Revenue</div>
+              <span class="hero-stat-delta delta-up">▲ 23% vs last month</span>
+            </div>
+            <div class="hero-stat-card">
+              <div class="hero-stat-icon blue">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div class="hero-stat-val" data-counter="17">0</div>
+              <div class="hero-stat-label">New Leads This Month</div>
+              <span class="hero-stat-delta delta-up">▲ 5 new today</span>
+            </div>
+            <div class="hero-stat-card">
+              <div class="hero-stat-icon gold">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              </div>
+              <div class="hero-stat-val" data-counter="6">0</div>
+              <div class="hero-stat-label">Active Quotations</div>
+              <span class="hero-stat-delta delta-up">▲ 2 pending response</span>
+            </div>
+            <div class="hero-stat-card">
+              <div class="hero-stat-icon rose">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </div>
+              <div class="hero-stat-val" data-counter="4">0</div>
+              <div class="hero-stat-label">Confirmed Bookings</div>
+              <span class="hero-stat-delta delta-up">▲ Next: 8 June</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- KPI Cards -->
+        <div class="kpi-grid" data-reveal data-delay="100">
+
+          <div class="kpi-card kpi-emerald">
+            <div class="kpi-top">
+              <div class="kpi-icon emerald">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <span class="kpi-trend up">▲ +23%</span>
+            </div>
+            <div class="kpi-value" data-counter="125000" data-prefix="₨">0</div>
+            <div class="kpi-label">Monthly Revenue</div>
+            <div class="kpi-sparkline" id="spark-revenue"></div>
+            <div class="kpi-compare">vs PKR 1,01,600 last month</div>
+          </div>
+
+          <div class="kpi-card kpi-blue">
+            <div class="kpi-top">
+              <div class="kpi-icon blue">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+              </div>
+              <span class="kpi-trend up">▲ +5 today</span>
+            </div>
+            <div class="kpi-value" data-counter="17">0</div>
+            <div class="kpi-label">New Leads</div>
+            <div class="kpi-sparkline" id="spark-leads"></div>
+            <div class="kpi-compare">vs 12 leads last month</div>
+          </div>
+
+          <div class="kpi-card kpi-gold">
+            <div class="kpi-top">
+              <div class="kpi-icon gold">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </div>
+              <span class="kpi-trend up">▲ +8%</span>
+            </div>
+            <div class="kpi-value" id="kpi-conversion">68%</div>
+            <div class="kpi-label">Conversion Rate</div>
+            <div class="kpi-sparkline" id="spark-conversion"></div>
+            <div class="kpi-compare">vs 60% last month</div>
+          </div>
+
+          <div class="kpi-card kpi-rose">
+            <div class="kpi-top">
+              <div class="kpi-icon rose">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <span class="kpi-trend up">▲ 15% faster</span>
+            </div>
+            <div class="kpi-value">18 min</div>
+            <div class="kpi-label">Avg Response Time</div>
+            <div class="kpi-sparkline" id="spark-response"></div>
+            <div class="kpi-compare">Industry avg: 2.5 hours</div>
+          </div>
+
+          <div class="kpi-card kpi-purple">
+            <div class="kpi-top">
+              <div class="kpi-icon purple">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              <span class="kpi-trend up">▲ +340</span>
+            </div>
+            <div class="kpi-value" data-counter="2140">0</div>
+            <div class="kpi-label">Profile Views</div>
+            <div class="kpi-sparkline" id="spark-views"></div>
+            <div class="kpi-compare">vs 1,800 last month</div>
+          </div>
+
+          <div class="kpi-card kpi-amber">
+            <div class="kpi-top">
+              <div class="kpi-icon amber">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <span class="kpi-trend up">▲ +5%</span>
+            </div>
+            <div class="kpi-value">92%</div>
+            <div class="kpi-label">Booking Success Rate</div>
+            <div class="kpi-sparkline" id="spark-success"></div>
+            <div class="kpi-compare">Elite Vendor avg: 88%</div>
+          </div>
+
+        </div>
+
+        <!-- Two-col: Revenue Chart + AI Assistant -->
+        <div class="three-col-grid" data-reveal data-delay="200">
+
+          <!-- Revenue Chart -->
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title">Revenue & Leads Analytics</div>
+                <div class="card-subtitle">Track your business growth over time</div>
+              </div>
+              <div class="chart-tabs" id="chart-tabs">
+                <button class="chart-tab active" data-range="7d">7D</button>
+                <button class="chart-tab" data-range="30d">30D</button>
+                <button class="chart-tab" data-range="90d">90D</button>
+                <button class="chart-tab" data-range="12m">12M</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="chart-svg-wrapper">
+                <svg id="revenue-chart" width="100%" height="200" viewBox="0 0 600 200" preserveAspectRatio="none"></svg>
+              </div>
+              <div class="chart-stats-row" style="margin-top:16px;">
+                <div class="chart-stat">
+                  <div class="chart-stat-val" style="color:var(--emerald);">PKR 1.25L</div>
+                  <div class="chart-stat-label">Total Revenue</div>
+                </div>
+                <div class="chart-stat">
+                  <div class="chart-stat-val" style="color:var(--blue);">17</div>
+                  <div class="chart-stat-label">Total Leads</div>
+                </div>
+                <div class="chart-stat">
+                  <div class="chart-stat-val" style="color:var(--gold);">68%</div>
+                  <div class="chart-stat-label">Conversion</div>
+                </div>
+                <div class="chart-stat">
+                  <div class="chart-stat-val" style="color:var(--purple);">4</div>
+                  <div class="chart-stat-label">Bookings</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Assistant -->
+          <div class="ai-assistant-panel">
+            <div class="ai-header">
+              <div class="ai-avatar">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+              </div>
+              <div>
+                <div class="ai-title">NEXUS AI Assistant</div>
+                <div class="ai-subtitle">Powered by Vendor Intelligence</div>
+              </div>
+              <div class="ai-online">
+                <span style="width:6px;height:6px;border-radius:50%;background:#4ade80;display:inline-block;"></span>
+                Online
+              </div>
+            </div>
+            <div class="ai-recommendations">
+              <div class="ai-rec">
+                <div class="ai-rec-icon">📈</div>
+                <div class="ai-rec-text">
+                  <strong>Increase Package Pricing</strong>
+                  Raise your Gold Wedding package by 10% — market demand is up 18% this season.
+                  <div class="ai-rec-action">Apply Suggestion →</div>
+                </div>
+              </div>
+              <div class="ai-rec">
+                <div class="ai-rec-icon">⚡</div>
+                <div class="ai-rec-text">
+                  <strong>Response Time Improved</strong>
+                  Your avg response dropped to 18 min — up 15% faster than last month. Keep it up!
+                  <div class="ai-rec-action">View Details →</div>
+                </div>
+              </div>
+              <div class="ai-rec">
+                <div class="ai-rec-icon">📸</div>
+                <div class="ai-rec-text">
+                  <strong>Portfolio Missing Videos</strong>
+                  Vendors with video portfolios get 2.4× more leads. Add 3 videos to boost views.
+                  <div class="ai-rec-action" onclick="switchPanel('portfolio')">Go to Portfolio →</div>
+                </div>
+              </div>
+              <div class="ai-rec">
+                <div class="ai-rec-icon">🎯</div>
+                <div class="ai-rec-text">
+                  <strong>5 Hot Leads Waiting</strong>
+                  You have 5 new high-budget inquiries. Reply within 1 hour to maximize conversion.
+                  <div class="ai-rec-action" onclick="switchPanel('leads')">View Leads →</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Recent Leads preview + Pipeline preview -->
+        <div class="two-col-grid" data-reveal data-delay="300">
+
+          <!-- Recent Leads -->
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title">Recent Leads</div>
+                <div class="card-subtitle">5 new inquiries today</div>
+              </div>
+              <button class="btn-xs btn-primary-xs" onclick="switchPanel('leads')">View All</button>
+            </div>
+            <div class="card-body" style="padding-top:14px;">
+              <div class="leads-list" id="overview-leads-preview">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Pipeline -->
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <div class="card-title">Booking Status</div>
+                <div class="card-subtitle">Live pipeline overview</div>
+              </div>
+              <button class="btn-xs btn-outline-xs" onclick="switchPanel('pipeline')">Full Board</button>
+            </div>
+            <div class="card-body" style="padding-top:14px;">
+              <div style="display:flex;flex-direction:column;gap:10px;" id="pipeline-preview">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- ============================================================
+           PANEL: LEADS
+           ============================================================ -->
+      <section class="db-panel" id="panel-leads">
+        <div class="section-row" data-reveal>
+          <div>
+            <div class="section-eyebrow">● CRM</div>
+            <div class="section-h2">Lead Management Center</div>
+            <div class="section-sub">5 new leads today · 17 total this month</div>
+          </div>
+          <button class="btn-xs btn-primary-xs" onclick="openQuotePanel()">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            New Quote
+          </button>
+        </div>
+
+        <div class="card" data-reveal data-delay="100">
+          <div class="card-header">
+            <div class="leads-filter" id="leads-filter">
+              <button class="filter-chip active" data-filter="all">All (17)</button>
+              <button class="filter-chip" data-filter="hot">🔥 Hot (5)</button>
+              <button class="filter-chip" data-filter="new">🆕 New (8)</button>
+              <button class="filter-chip" data-filter="warm">☀️ Warm (4)</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="leads-list" id="leads-list-full">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           PANEL: QUOTES
+           ============================================================ -->
+      <section class="db-panel" id="panel-quotes">
+        <div class="section-row" data-reveal>
+          <div>
+            <div class="section-eyebrow">● Quotations</div>
+            <div class="section-h2">Smart Quote Builder</div>
+            <div class="section-sub">Create professional quotations in seconds</div>
+          </div>
+          <button class="btn-xs btn-primary-xs" onclick="openQuotePanel()">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            Create Quote
+          </button>
+        </div>
+
+        <div class="two-col-grid">
+          <!-- Active Quotes -->
+          <div class="card" data-reveal data-delay="100">
+            <div class="card-header">
+              <div class="card-title">Active Quotations</div>
+            </div>
+            <div class="card-body">
+              <div style="display:flex;flex-direction:column;gap:12px;" id="quotes-list"></div>
+            </div>
+          </div>
+
+          <!-- Quote Stats -->
+          <div class="card" data-reveal data-delay="200">
+            <div class="card-header">
+              <div class="card-title">Quote Performance</div>
+            </div>
+            <div class="card-body">
+              <div style="display:flex;flex-direction:column;gap:20px;">
+                <div>
+                  <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
+                    <span class="fs-sm fw-800">Acceptance Rate</span>
+                    <span class="fs-sm fw-800 text-emerald">68%</span>
+                  </div>
+                  <div style="height:8px;background:var(--border);border-radius:999px;overflow:hidden;">
+                    <div style="width:68%;height:100%;background:linear-gradient(90deg,var(--emerald),var(--emerald-mid));border-radius:999px;"></div>
+                  </div>
+                </div>
+                <div>
+                  <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
+                    <span class="fs-sm fw-800">Sent This Month</span>
+                    <span class="fs-sm fw-800 text-blue">12</span>
+                  </div>
+                  <div style="height:8px;background:var(--border);border-radius:999px;overflow:hidden;">
+                    <div style="width:80%;height:100%;background:linear-gradient(90deg,var(--blue),#60a5fa);border-radius:999px;"></div>
+                  </div>
+                </div>
+                <div>
+                  <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
+                    <span class="fs-sm fw-800">Avg Quote Value</span>
+                    <span class="fs-sm fw-800 text-gold">PKR 1.4L</span>
+                  </div>
+                  <div style="height:8px;background:var(--border);border-radius:999px;overflow:hidden;">
+                    <div style="width:55%;height:100%;background:linear-gradient(90deg,var(--gold),#f5d060);border-radius:999px;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           PANEL: PIPELINE (Kanban)
+           ============================================================ -->
+      <section class="db-panel" id="panel-pipeline">
+        <div class="section-row" data-reveal>
+          <div>
+            <div class="section-eyebrow">● Pipeline</div>
+            <div class="section-h2">Booking Pipeline</div>
+            <div class="section-sub">Drag and drop to update booking stages</div>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <span class="filter-chip">Total: PKR 8.7L</span>
+            <span class="filter-chip active">4 Active</span>
+          </div>
+        </div>
+
+        <div class="kanban-board" id="kanban-board" data-reveal data-delay="100">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- ============================================================
+           PANEL: CALENDAR
+           ============================================================ -->
+      <section class="db-panel" id="panel-calendar">
+        <div class="section-row" data-reveal>
+          <div>
+            <div class="section-eyebrow">● Schedule</div>
+            <div class="section-h2">Event Calendar</div>
+            <div class="section-sub">June 2026 — 4 events booked</div>
+          </div>
+          <div class="chart-tabs">
+            <button class="chart-tab active" data-cal-view="month">Month</button>
+            <button class="chart-tab" data-cal-view="week">Week</button>
+            <button class="chart-tab" data-cal-view="day">Day</button>
+          </div>
+        </div>
+
+        <div class="two-col-grid" data-reveal data-delay="100">
+          <!-- Calendar Grid -->
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">June 2026</div>
+              <div style="display:flex;gap:8px;">
+                <button class="header-icon-btn" style="width:30px;height:30px;">‹</button>
+                <button class="header-icon-btn" style="width:30px;height:30px;">›</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="calendar-grid" id="calendar-grid">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Upcoming Events -->
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Upcoming Events</div>
+            </div>
+            <div class="card-body">
+              <div style="display:flex;flex-direction:column;gap:12px;" id="upcoming-events">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           PANEL: PACKAGES
+           ============================================================ -->
+      <section class="db-panel" id="panel-packages">
+        <div class="section-row" data-reveal>
+          <div>
+            <div class="section-eyebrow">● Offerings</div>
+            <div class="section-h2">Package Management</div>
+            <div class="section-sub">Manage and optimize your service packages</div>
+          </div>
+          <button class="btn-xs btn-primary-xs">+ New Package</button>
+        </div>
+        <div class="packages-grid" id="packages-grid" data-reveal data-delay="100">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- ============================================================
+           PANEL: PORTFOLIO
+           ============================================================ -->
+      <section class="db-panel" id="panel-portfolio">
+        <div class="section-row" data-reveal>
+          <div>
+            <div class="section-eyebrow">● Creative Work</div>
+            <div class="section-h2">Portfolio Manager</div>
+            <div class="section-sub">48 photos · 6 videos · 2,140 views this month</div>
+          </div>
+          <button class="btn-xs btn-primary-xs">+ Upload Work</button>
+        </div>
+
+        <!-- Stats row -->
+        <div class="kpi-grid" style="grid-template-columns:repeat(3,1fr);" data-reveal data-delay="100">
+          <div class="kpi-card kpi-blue">
+            <div class="kpi-top"><div class="kpi-icon blue"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div><span class="kpi-trend up">▲ 340</span></div>
+            <div class="kpi-value" data-counter="2140">0</div>
+            <div class="kpi-label">Portfolio Views</div>
+          </div>
+          <div class="kpi-card kpi-rose">
+            <div class="kpi-top"><div class="kpi-icon rose"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div><span class="kpi-trend up">▲ +28</span></div>
+            <div class="kpi-value" data-counter="189">0</div>
+            <div class="kpi-label">Portfolio Saves</div>
+          </div>
+          <div class="kpi-card kpi-emerald">
+            <div class="kpi-top"><div class="kpi-icon emerald"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><span class="kpi-trend up">▲ 3</span></div>
+            <div class="kpi-value">9</div>
+            <div class="kpi-label">Leads from Portfolio</div>
+          </div>
+        </div>
+
+        <div class="card" data-reveal data-delay="200">
+          <div class="card-header">
+            <div class="card-title">Your Portfolio</div>
+            <div class="leads-filter">
+              <button class="filter-chip active">All</button>
+              <button class="filter-chip">Photos</button>
+              <button class="filter-chip">Videos</button>
+              <button class="filter-chip">Albums</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="portfolio-grid" id="portfolio-grid">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           PANEL: REVIEWS
+           ============================================================ -->
+      <section class="db-panel" id="panel-reviews">
+        <div class="section-row" data-reveal>
+          <div>
+            <div class="section-eyebrow">● Reputation</div>
+            <div class="section-h2">Reviews &amp; Trust</div>
+            <div class="section-sub">148 reviews · 4.95 average rating</div>
+          </div>
+        </div>
+
+        <div class="two-col-grid" data-reveal data-delay="100">
+          <!-- Rating Summary -->
+          <div class="card">
+            <div class="card-body">
+              <div class="rating-hero">
+                <div class="rating-number">4.95</div>
+                <div class="rating-stars">★★★★★</div>
+                <div class="rating-count">Based on 148 verified reviews</div>
+              </div>
+              <div style="margin-top:20px;display:flex;flex-direction:column;gap:10px;">
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <span style="font-size:0.8rem;width:20px;font-weight:700;color:var(--gold);">5★</span>
+                  <div style="flex:1;height:8px;background:var(--border);border-radius:999px;overflow:hidden;"><div style="width:91%;height:100%;background:var(--gold);border-radius:999px;"></div></div>
+                  <span style="font-size:0.75rem;color:var(--text-muted);">135</span>
+                </div>
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <span style="font-size:0.8rem;width:20px;font-weight:700;color:var(--amber);">4★</span>
+                  <div style="flex:1;height:8px;background:var(--border);border-radius:999px;overflow:hidden;"><div style="width:7%;height:100%;background:var(--amber);border-radius:999px;"></div></div>
+                  <span style="font-size:0.75rem;color:var(--text-muted);">10</span>
+                </div>
+                <div style="display:flex;align-items:center;gap:12px;">
+                  <span style="font-size:0.8rem;width:20px;font-weight:700;color:var(--text-faint);">3★</span>
+                  <div style="flex:1;height:8px;background:var(--border);border-radius:999px;overflow:hidden;"><div style="width:2%;height:100%;background:var(--border-strong);border-radius:999px;"></div></div>
+                  <span style="font-size:0.75rem;color:var(--text-muted);">3</span>
+                </div>
+              </div>
+              <div style="margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+                <div style="text-align:center;padding:14px;background:var(--canvas);border-radius:var(--r-md);">
+                  <div style="font-family:var(--font-display);font-size:1.3rem;font-weight:900;color:var(--emerald);">98%</div>
+                  <div style="font-size:0.75rem;color:var(--text-muted);">Response Rate</div>
+                </div>
+                <div style="text-align:center;padding:14px;background:var(--canvas);border-radius:var(--r-md);">
+                  <div style="font-family:var(--font-display);font-size:1.3rem;font-weight:900;color:var(--blue);">Elite</div>
+                  <div style="font-size:0.75rem;color:var(--text-muted);">Vendor Status</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Reviews List -->
+          <div style="display:flex;flex-direction:column;gap:12px;" id="reviews-list">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           PANEL: ANALYTICS
+           ============================================================ -->
+      <section class="db-panel" id="panel-analytics">
+        <div class="section-row" data-reveal>
+          <div>
+            <div class="section-eyebrow">● Insights</div>
+            <div class="section-h2">Business Analytics</div>
+            <div class="section-sub">Deep dive into your growth metrics</div>
+          </div>
+          <div class="chart-tabs" id="analytics-tabs">
+            <button class="chart-tab active" data-range="7d">7D</button>
+            <button class="chart-tab" data-range="30d">30D</button>
+            <button class="chart-tab" data-range="90d">90D</button>
+            <button class="chart-tab" data-range="12m">12M</button>
+          </div>
+        </div>
+
+        <div class="kpi-grid" data-reveal data-delay="100">
+          <div class="kpi-card kpi-emerald">
+            <div class="kpi-top"><div class="kpi-icon emerald"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><span class="kpi-trend up">▲ 23%</span></div>
+            <div class="kpi-value" data-counter="125000" data-prefix="₨">0</div>
+            <div class="kpi-label">Revenue (Jun)</div>
+            <div class="kpi-sparkline" id="a-spark-1"></div>
+          </div>
+          <div class="kpi-card kpi-blue">
+            <div class="kpi-top"><div class="kpi-icon blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><span class="kpi-trend up">▲ 42%</span></div>
+            <div class="kpi-value" data-counter="17">0</div>
+            <div class="kpi-label">Total Leads</div>
+            <div class="kpi-sparkline" id="a-spark-2"></div>
+          </div>
+          <div class="kpi-card kpi-purple">
+            <div class="kpi-top"><div class="kpi-icon purple"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><span class="kpi-trend up">▲ 8%</span></div>
+            <div class="kpi-value">68%</div>
+            <div class="kpi-label">Conversion Rate</div>
+            <div class="kpi-sparkline" id="a-spark-3"></div>
+          </div>
+        </div>
+
+        <div class="card" data-reveal data-delay="200">
+          <div class="card-header">
+            <div class="card-title">Revenue Trend — 12 Months</div>
+          </div>
+          <div class="card-body">
+            <svg id="analytics-chart" width="100%" height="240" viewBox="0 0 700 240" preserveAspectRatio="none"></svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           PANEL: MESSAGES
+           ============================================================ -->
+      <section class="db-panel" id="panel-messages">
+        <div class="section-row" data-reveal>
+          <div>
+            <div class="section-eyebrow">● Communications</div>
+            <div class="section-h2">Messages Center</div>
+            <div class="section-sub">3 unread · Reply within 18 min to maintain Elite status</div>
+          </div>
+        </div>
+
+        <div class="card" data-reveal data-delay="100" style="padding:0;overflow:hidden;">
+          <div class="messages-layout">
+            <!-- Conversations list -->
+            <div class="msg-sidebar">
+              <div class="msg-sidebar-header">💬 Conversations</div>
+              <div id="msg-threads">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+
+            <!-- Active Chat -->
+            <div class="msg-main" id="msg-main">
+              <div class="msg-header">
+                <div class="review-avatar" style="background:linear-gradient(135deg,var(--blue),var(--purple));">AK</div>
+                <div>
+                  <div style="font-family:var(--font-display);font-size:0.88rem;font-weight:700;color:var(--text-heading);">Ayesha &amp; Bilal</div>
+                  <div style="font-size:0.75rem;color:var(--text-muted);">Wedding · 28 Dec 2026 · Islamabad</div>
+                </div>
+                <div style="margin-left:auto;display:flex;gap:8px;">
+                  <button class="header-icon-btn" style="width:32px;height:32px;" title="Schedule call"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.37a16 16 0 0 0 6 6l1.27-.78a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></button>
+                  <button class="btn-xs btn-emerald-xs" onclick="openQuotePanel()">Send Quote</button>
+                </div>
+              </div>
+
+              <div class="msg-chat-area" id="chat-messages">
+                <!-- Populated by JS -->
+              </div>
+
+              <!-- Quick replies -->
+              <div style="padding:0 20px 10px;display:flex;gap:8px;flex-wrap:wrap;">
+                <button class="filter-chip" onclick="sendQuickReply(this)" style="font-size:0.72rem;padding:5px 12px;">Thank you for reaching out! 🙏</button>
+                <button class="filter-chip" onclick="sendQuickReply(this)" style="font-size:0.72rem;padding:5px 12px;">I'll send a quote shortly</button>
+                <button class="filter-chip" onclick="sendQuickReply(this)" style="font-size:0.72rem;padding:5px 12px;">Can we schedule a call?</button>
+              </div>
+
+              <div class="msg-input-area">
+                <button class="header-icon-btn" style="width:36px;height:36px;flex-shrink:0;" title="Attach file">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+                </button>
+                <input type="text" class="msg-input" id="msg-text-input" placeholder="Type a message…">
+                <button class="msg-send-btn" onclick="sendMessage()" aria-label="Send">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           PANEL: PAYMENTS
+           ============================================================ -->
+      <section class="db-panel" id="panel-payments">
+        <div class="section-row" data-reveal>
+          <div>
+            <div class="section-eyebrow">● Finance</div>
+            <div class="section-h2">Payments &amp; Revenue</div>
+          </div>
+        </div>
+
+        <div class="kpi-grid" data-reveal data-delay="100">
+          <div class="kpi-card kpi-emerald">
+            <div class="kpi-top"><div class="kpi-icon emerald"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><span class="kpi-trend up">▲ 23%</span></div>
+            <div class="kpi-value" data-counter="125000" data-prefix="₨">0</div>
+            <div class="kpi-label">Received This Month</div>
+          </div>
+          <div class="kpi-card kpi-gold">
+            <div class="kpi-top"><div class="kpi-icon gold"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><span class="kpi-trend down">Pending</span></div>
+            <div class="kpi-value" data-counter="85000" data-prefix="₨">0</div>
+            <div class="kpi-label">Pending Payments</div>
+          </div>
+          <div class="kpi-card kpi-blue">
+            <div class="kpi-top"><div class="kpi-icon blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div><span class="kpi-trend up">▲ 12%</span></div>
+            <div class="kpi-value" data-counter="445000" data-prefix="₨">0</div>
+            <div class="kpi-label">Total Earned (2026)</div>
+          </div>
+        </div>
+
+        <div class="card" data-reveal data-delay="200">
+          <div class="card-header"><div class="card-title">Transaction History</div></div>
+          <div class="card-body" id="transactions-list"></div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           PANEL: SETTINGS
+           ============================================================ -->
+      <section class="db-panel" id="panel-settings">
+        <div data-reveal>
+          <div class="section-eyebrow">● Account</div>
+          <div class="section-h2">Profile &amp; Settings</div>
+        </div>
+
+        <div class="two-col-grid" data-reveal data-delay="100">
+          <div class="card">
+            <div class="card-header"><div class="card-title">Business Profile</div></div>
+            <div class="card-body" style="display:flex;flex-direction:column;gap:16px;">
+              <div style="display:flex;align-items:center;gap:16px;margin-bottom:8px;">
+                <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--purple));display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:#fff;border:3px solid var(--gold);">AK</div>
+                <div>
+                  <div style="font-family:var(--font-display);font-size:1rem;font-weight:800;color:var(--text-heading);">Ahmed Karim Photography</div>
+                  <div style="font-size:0.82rem;color:var(--text-muted);">Photography Studio · Islamabad</div>
+                  <div style="margin-top:6px;display:inline-flex;align-items:center;gap:6px;background:var(--gold-light);border:1px solid rgba(212,175,55,0.3);border-radius:999px;padding:3px 10px;font-family:var(--font-display);font-size:0.7rem;font-weight:800;color:#a07d1c;">★ Elite Verified Vendor</div>
+                </div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div><label style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--text-faint);display:block;margin-bottom:4px;">Business Name</label><input type="text" value="Ahmed Karim Photography" style="width:100%;padding:10px 14px;border:1.5px solid var(--border);border-radius:var(--r-md);font-size:0.88rem;outline:none;color:var(--text-heading);font-family:var(--font-body);"></div>
+                <div><label style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--text-faint);display:block;margin-bottom:4px;">Phone / WhatsApp</label><input type="tel" value="+92 300 1234567" style="width:100%;padding:10px 14px;border:1.5px solid var(--border);border-radius:var(--r-md);font-size:0.88rem;outline:none;color:var(--text-heading);font-family:var(--font-body);"></div>
+                <div><label style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--text-faint);display:block;margin-bottom:4px;">City</label><select style="width:100%;padding:10px 14px;border:1.5px solid var(--border);border-radius:var(--r-md);font-size:0.88rem;outline:none;color:var(--text-heading);font-family:var(--font-body);"><option>Islamabad</option><option>Lahore</option><option>Karachi</option></select></div>
+                <button style="padding:12px;background:linear-gradient(135deg,var(--emerald),var(--emerald-mid));color:#fff;border-radius:var(--r-full);font-family:var(--font-display);font-size:0.88rem;font-weight:700;">Save Changes</button>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <div class="card">
+              <div class="card-header"><div class="card-title">Availability Status</div></div>
+              <div class="card-body">
+                <div style="display:flex;align-items:center;justify-content:space-between;">
+                  <span class="status-pill"><span class="status-dot"></span>Open for Bookings</span>
+                  <div style="width:44px;height:24px;background:var(--emerald);border-radius:999px;cursor:pointer;position:relative;"><div style="position:absolute;top:3px;right:4px;width:18px;height:18px;background:#fff;border-radius:50%;box-shadow:0 1px 4px rgba(0,0,0,0.2);"></div></div>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header"><div class="card-title">Notification Settings</div></div>
+              <div class="card-body" style="display:flex;flex-direction:column;gap:14px;">
+                <div style="display:flex;justify-content:space-between;align-items:center;"><span style="font-size:0.85rem;font-weight:600;color:var(--text-body);">New Lead Alerts</span><div style="width:40px;height:22px;background:var(--blue);border-radius:999px;cursor:pointer;position:relative;"><div style="position:absolute;top:3px;right:3px;width:16px;height:16px;background:#fff;border-radius:50%;box-shadow:0 1px 3px rgba(0,0,0,0.15);"></div></div></div>
+                <div style="display:flex;justify-content:space-between;align-items:center;"><span style="font-size:0.85rem;font-weight:600;color:var(--text-body);">Quote Responses</span><div style="width:40px;height:22px;background:var(--blue);border-radius:999px;cursor:pointer;position:relative;"><div style="position:absolute;top:3px;right:3px;width:16px;height:16px;background:#fff;border-radius:50%;box-shadow:0 1px 3px rgba(0,0,0,0.15);"></div></div></div>
+                <div style="display:flex;justify-content:space-between;align-items:center;"><span style="font-size:0.85rem;font-weight:600;color:var(--text-body);">Payment Received</span><div style="width:40px;height:22px;background:var(--emerald);border-radius:999px;cursor:pointer;position:relative;"><div style="position:absolute;top:3px;right:3px;width:16px;height:16px;background:#fff;border-radius:50%;box-shadow:0 1px 3px rgba(0,0,0,0.15);"></div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<!-- ============================================================
+     QUOTE PANEL (Drawer)
+     ============================================================ -->
+<div class="panel-backdrop" id="quote-backdrop" onclick="closeQuotePanel()"></div>
+<aside class="quote-panel" id="quote-panel">
+  <div class="quote-panel-header">
+    <div>
+      <div class="quote-panel-title">Smart Quote Builder</div>
+      <div style="font-size:0.75rem;color:var(--text-muted);margin-top:2px;">Live total · PDF ready</div>
+    </div>
+    <button class="panel-close-btn" onclick="closeQuotePanel()">✕</button>
+  </div>
+
+  <div class="quote-panel-body">
+    <!-- Client Info -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+      <div><label style="font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--text-faint);display:block;margin-bottom:4px;">Client Name</label><input type="text" placeholder="e.g. Ayesha Khan" style="width:100%;padding:9px 12px;border:1.5px solid var(--border);border-radius:var(--r-md);font-size:0.85rem;outline:none;"></div>
+      <div><label style="font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--text-faint);display:block;margin-bottom:4px;">Event Type</label><select style="width:100%;padding:9px 12px;border:1.5px solid var(--border);border-radius:var(--r-md);font-size:0.85rem;outline:none;"><option>Wedding</option><option>Mehndi</option><option>Corporate</option><option>Birthday</option></select></div>
+    </div>
+
+    <!-- Line Items -->
+    <div>
+      <div style="font-family:var(--font-display);font-size:0.82rem;font-weight:700;color:var(--text-heading);margin-bottom:10px;">Service Line Items</div>
+      <div class="quote-line-items" id="quote-line-items">
+        <!-- Populated by JS -->
+      </div>
+      <button onclick="addQuoteLine()" style="margin-top:10px;width:100%;padding:9px;border:1.5px dashed var(--border);border-radius:var(--r-md);font-family:var(--font-display);font-size:0.8rem;font-weight:700;color:var(--text-muted);transition:all 0.2s ease;">+ Add Service Line</button>
+    </div>
+
+    <!-- Discount -->
+    <div style="display:flex;align-items:center;gap:12px;padding:14px;background:var(--canvas);border:1px solid var(--border);border-radius:var(--r-md);">
+      <input type="checkbox" id="discount-toggle" onchange="updateQuoteTotal()" style="width:16px;height:16px;accent-color:var(--emerald);">
+      <label for="discount-toggle" style="font-family:var(--font-display);font-size:0.85rem;font-weight:600;color:var(--text-body);flex:1;">Apply Ecosystem Discount</label>
+      <input type="number" value="10" min="0" max="50" id="discount-pct" style="width:60px;padding:6px 8px;border:1px solid var(--border);border-radius:var(--r-sm);font-size:0.82rem;text-align:center;outline:none;" onchange="updateQuoteTotal()">
+      <span style="font-size:0.82rem;color:var(--text-muted);">%</span>
+    </div>
+
+    <!-- Total -->
+    <div class="quote-total-box">
+      <div>
+        <div class="quote-total-label">Total Quote Value</div>
+        <div style="font-size:0.72rem;color:rgba(255,255,255,0.3);margin-top:2px;">Incl. all services</div>
+      </div>
+      <div class="quote-total-val" id="quote-total-display">PKR 0</div>
+    </div>
+
+    <div style="padding:12px;background:var(--emerald-light);border-radius:var(--r-md);font-size:0.8rem;color:var(--emerald);border:1px solid rgba(15,91,62,0.15);">
+      ✅ Professional PDF quotation will be generated automatically with your NEXUS Elite branding.
+    </div>
+  </div>
+
+  <div class="quote-panel-footer">
+    <button class="btn-panel-secondary" onclick="closeQuotePanel()">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+      Save Draft
+    </button>
+    <button class="btn-panel-primary" onclick="sendQuote()">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      Send Quote to Client
+    </button>
+  </div>
+</aside>
+
+<!-- ============================================================
+     FAB — QUICK ACTIONS
+     ============================================================ -->
+<div class="quick-actions-fab">
+  <div class="fab-menu" id="fab-menu">
+    <div class="fab-item" onclick="openQuotePanel()">📄 Send Quote</div>
+    <div class="fab-item" onclick="switchPanel('portfolio')">📸 Upload Portfolio</div>
+    <div class="fab-item" onclick="switchPanel('packages')">📦 Create Package</div>
+    <div class="fab-item" onclick="switchPanel('leads')">👥 View Leads</div>
+  </div>
+  <button class="fab-main" id="fab-main-btn" onclick="toggleFab()" aria-label="Quick Actions">+</button>
+</div>
+
+<script src="vendor-dashboard.js"></script>
+</body>
+</html>

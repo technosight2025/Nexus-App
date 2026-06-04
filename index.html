@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXUS — Pakistan's first intelligent Event Ecosystem Platform. Plan weddings, corporate events, and celebrations in minutes with elite venues, verified vendors, and live budget tools.">
+  <meta name="keywords" content="Nexus Pakistan, Event Platform, Wedding Venues Islamabad Lahore Karachi, Event Planner Pakistan, Catering Photography Decoration">
+  <title>NEXUS — Pakistan's Intelligent Event Ecosystem Platform</title>
+
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="agent.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header id="main-header">
+    <div class="container">
+      <a href="#" class="logo" id="header-logo">NEXUS<span>.</span></a>
+
+      <nav class="nav-links" id="desktop-nav">
+        <a href="#venues"   class="nav-link">Venues</a>
+        <a href="#vendors"  class="nav-link">Vendors</a>
+        <a href="#packages" class="nav-link">Packages</a>
+        <a href="#how-works" class="nav-link">How It Works</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#vendor-recruit" class="nav-join-btn" id="nav-btn-join">Join as Vendor</a>
+        <a href="#budget-builder"  class="nav-cta-btn"  id="nav-btn-cta">Build My Event</a>
+        <button class="hamburger" id="hamburger-menu" aria-label="Toggle Navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="mobile-drawer-inner">
+      <nav class="nav-links">
+        <a href="#venues"        class="nav-link" onclick="toggleMobileMenu()">Venues</a>
+        <a href="#vendors"       class="nav-link" onclick="toggleMobileMenu()">Vendors</a>
+        <a href="#packages"      class="nav-link" onclick="toggleMobileMenu()">Packages</a>
+        <a href="#how-works"     class="nav-link" onclick="toggleMobileMenu()">How It Works</a>
+        <a href="#vendor-recruit" class="btn btn-outline-emerald" style="width:100%; margin-top:8px;" onclick="toggleMobileMenu()">Join as Vendor</a>
+        <a href="#budget-builder" class="btn btn-primary"         style="width:100%;" onclick="toggleMobileMenu()">Build My Event</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       1. HERO — CINEMATIC FULL SCREEN
+       ============================================================ -->
+  <section class="hero" id="hero">
+
+    <!-- Background image with ken-burns animation -->
+    <div class="hero-bg-image">
+      <img src="assets/hero-bg.jpg" alt="Luxurious Pakistani Event" id="hero-main-image">
+    </div>
+
+    <!-- Cinematic overlays -->
+    <div class="hero-overlay-gradient"></div>
+    <div class="hero-noise"></div>
+
+    <!-- Main content — split layout -->
+    <div class="hero-content-wrapper">
+      <div class="container">
+
+        <!-- LEFT: Headline, CTAs, Social Proof -->
+        <div class="hero-text">
+          <div class="hero-live-tag">
+            <span class="live-dot"></span>
+            Pakistan's Event Ecosystem
+          </div>
+
+          <h1 class="hero-headline">
+            Plan Your Entire<br>
+            Event in<br>
+            <span class="accent-gold">Minutes.</span>
+          </h1>
+
+          <p class="hero-subheadline">
+            Find elite venues, compare verified vendors, build complete packages, and get instant budgets — all in one intelligent platform.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#budget-builder" class="btn btn-gold btn-lg" id="hero-btn-build">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              Build My Event
+            </a>
+            <a href="#venues" class="btn btn-ghost btn-lg" id="hero-btn-explore">
+              Explore Venues
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <!-- Social proof -->
+          <div class="hero-social-proof">
+            <div class="proof-avatars">
+              <div class="proof-avatar">A</div>
+              <div class="proof-avatar">S</div>
+              <div class="proof-avatar">R</div>
+              <div class="proof-avatar">F</div>
+              <div class="proof-avatar">Z</div>
+            </div>
+            <p class="proof-text"><strong>18,000+ events</strong> successfully planned<br>across Pakistan this year</p>
+          </div>
+        </div>
+
+        <!-- RIGHT: Floating Fintech-Style Budget Card -->
+        <div class="hero-budget-card-wrapper">
+          <div class="hero-budget-card" id="hero-budget-card">
+            <div class="hero-budget-card-header">
+              <div>
+                <div class="hbc-title">Live Event Quote</div>
+                <div class="hbc-total" id="hbc-total-display">PKR 9,85,000</div>
+              </div>
+              <div class="hbc-live-badge">
+                <span class="live-dot"></span> Live
+              </div>
+            </div>
+
+            <div class="hbc-lines">
+              <div class="hbc-line">
+                <div class="hbc-line-label">
+                  <div class="hbc-icon emerald">🏛</div>
+                  Gold Venue (300 Guests)
+                </div>
+                <div class="hbc-line-val">PKR 4.5L</div>
+              </div>
+              <div class="hbc-progress-bar"><div class="hbc-progress-fill" style="width: 58%;"></div></div>
+
+              <div class="hbc-line">
+                <div class="hbc-line-label">
+                  <div class="hbc-icon gold">🍽</div>
+                  Deluxe Catering
+                </div>
+                <div class="hbc-line-val">PKR 5.4L</div>
+              </div>
+              <div class="hbc-progress-bar"><div class="hbc-progress-fill" style="width: 70%;"></div></div>
+
+              <div class="hbc-line">
+                <div class="hbc-line-label">
+                  <div class="hbc-icon blue">📸</div>
+                  Photography
+                </div>
+                <div class="hbc-line-val">PKR 95K</div>
+              </div>
+              <div class="hbc-progress-bar"><div class="hbc-progress-fill" style="width: 30%;"></div></div>
+
+              <div class="hbc-line">
+                <div class="hbc-line-label">
+                  <div class="hbc-icon rose">🌸</div>
+                  Stage Decor
+                </div>
+                <div class="hbc-line-val">PKR 1.2L</div>
+              </div>
+              <div class="hbc-progress-bar"><div class="hbc-progress-fill" style="width: 38%;"></div></div>
+            </div>
+
+            <div class="hbc-divider"></div>
+
+            <a href="#budget-builder" class="btn btn-gold" style="width:100%; justify-content:center;">
+              Customize My Budget
+            </a>
+          </div>
+
+          <!-- Activity ticker -->
+          <div class="activity-ticker">
+            <span class="ticker-dot"></span>
+            <span class="ticker-text" id="activity-ticker-text">
+              🎉 Sana & Bilal just booked Serena Ballroom, Islamabad &nbsp;&nbsp;·&nbsp;&nbsp; ✅ DJ Zain confirmed for Saturday in Lahore &nbsp;&nbsp;·&nbsp;&nbsp; 📸 Tariq Studio got a new 5-star review &nbsp;&nbsp;·&nbsp;&nbsp; 🎉 Sana & Bilal just booked Serena Ballroom
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Smart Search Bar -->
+    <div class="hero-search-wrapper">
+      <div class="container">
+        <div class="smart-search" id="smart-search-bar">
+          <div class="search-field">
+            <label for="event-type">Event Type</label>
+            <select id="event-type">
+              <option value="wedding">Wedding / Barat</option>
+              <option value="mehndi">Mehndi / Mayun</option>
+              <option value="corporate">Corporate Gala</option>
+              <option value="birthday">Birthday Celebration</option>
+              <option value="exhibition">Exhibition / Launch</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="city-select">City</label>
+            <select id="city-select">
+              <option value="islamabad">Islamabad</option>
+              <option value="lahore">Lahore</option>
+              <option value="karachi">Karachi</option>
+              <option value="rawalpindi">Rawalpindi</option>
+              <option value="peshawar">Peshawar</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="guest-count-search">Guests</label>
+            <input type="number" id="guest-count-search" placeholder="e.g. 250" value="250">
+          </div>
+          <div class="search-field">
+            <label for="event-date">Date</label>
+            <input type="date" id="event-date">
+          </div>
+          <button class="btn-search" id="btn-search-go" aria-label="Search">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Strip -->
+    <div class="hero-stats-strip">
+      <div class="container">
+        <div class="hero-stats-grid">
+          <div class="hero-stat">
+            <span class="hero-stat-number">1,500<small>+</small></span>
+            <span class="hero-stat-label">Verified Vendors</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number">240<small>+</small></span>
+            <span class="hero-stat-label">Premium Venues</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number">18K<small>+</small></span>
+            <span class="hero-stat-label">Events Planned</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number">12</span>
+            <span class="hero-stat-label">Cities Served</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ============================================================
+       2. QUICK BUDGET BUILDER
+       ============================================================ -->
+  <section class="budget-builder" id="budget-builder">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Interactive Calculator</div>
+        <h2 class="section-title">Live <em>Budget Builder</em></h2>
+        <p class="section-sub">Toggle services, adjust guests, and watch your event estimate update instantly — like a fintech dashboard for your celebration.</p>
+      </div>
+
+      <div class="budget-builder-grid">
+        <!-- Controls -->
+        <div class="builder-controls" data-reveal data-delay="100">
+
+          <!-- Step 1: Guest Count -->
+          <div class="builder-group">
+            <div class="builder-group-label">
+              <h4>Guest Count</h4>
+              <span class="val-tag" id="guest-count-display">250 Guests</span>
+            </div>
+            <input type="range" id="guest-slider" min="50" max="1000" step="10" value="250" class="guest-range">
+            <div class="range-labels"><span>50</span><span>500</span><span>1000</span></div>
+          </div>
+
+          <!-- Step 2: Venue Tier -->
+          <div class="builder-group">
+            <div class="builder-group-label"><h4>Venue Tier</h4></div>
+            <div class="package-selector-grid" id="venue-package-selectors">
+              <div class="package-option selected" data-value="standard" data-base-cost="800">
+                <h5>Silver Venue</h5>
+                <p class="tier-label">Elegant Banquet Hall</p>
+                <div class="price">PKR 800/Guest</div>
+              </div>
+              <div class="package-option" data-value="premium" data-base-cost="1500">
+                <h5>Gold Venue</h5>
+                <p class="tier-label">Premium Marquee</p>
+                <div class="price">PKR 1,500/Guest</div>
+              </div>
+              <div class="package-option" data-value="luxury" data-base-cost="2800">
+                <h5>5-Star Plaza</h5>
+                <p class="tier-label">Luxury Hotel</p>
+                <div class="price">PKR 2,800/Guest</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3: Catering -->
+          <div class="builder-group">
+            <div class="builder-group-label"><h4>Catering Tier</h4></div>
+            <div class="package-selector-grid" id="catering-package-selectors">
+              <div class="package-option selected" data-value="standard" data-base-cost="1200">
+                <h5>Traditional</h5>
+                <p class="tier-label">1-Dish Desi Menu</p>
+                <div class="price">PKR 1,200/Guest</div>
+              </div>
+              <div class="package-option" data-value="premium" data-base-cost="1800">
+                <h5>Deluxe</h5>
+                <p class="tier-label">3-Dish Buffet</p>
+                <div class="price">PKR 1,800/Guest</div>
+              </div>
+              <div class="package-option" data-value="luxury" data-base-cost="3000">
+                <h5>Imperial Feast</h5>
+                <p class="tier-label">Live Multi-Cuisine</p>
+                <div class="price">PKR 3,000/Guest</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 4: Add-on Services -->
+          <div class="builder-group">
+            <div class="builder-group-label"><h4>Add-On Services</h4></div>
+            <div class="service-toggle-grid">
+              <div class="service-toggle-card selected" data-service="photography" data-price="95000">
+                <div class="toggle-details"><h5>Photography</h5><div class="price">PKR 95,000</div></div>
+                <div class="checkbox-custom">✓</div>
+              </div>
+              <div class="service-toggle-card selected" data-service="decor" data-price="120000">
+                <div class="toggle-details"><h5>Stage & Decor</h5><div class="price">PKR 120,000</div></div>
+                <div class="checkbox-custom">✓</div>
+              </div>
+              <div class="service-toggle-card" data-service="dj" data-price="45000">
+                <div class="toggle-details"><h5>DJ & Sound</h5><div class="price">PKR 45,000</div></div>
+                <div class="checkbox-custom"></div>
+              </div>
+              <div class="service-toggle-card" data-service="videography" data-price="110000">
+                <div class="toggle-details"><h5>Cinematic Video</h5><div class="price">PKR 110,000</div></div>
+                <div class="checkbox-custom"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Live Receipt Panel -->
+        <div class="budget-receipt-panel" data-reveal="right" data-delay="200">
+          <div class="receipt-header">
+            <h4>NEXUS Quote Summary</h4>
+            <p>Live estimate · Updates in real-time</p>
+          </div>
+
+          <div class="receipt-items" id="receipt-items-container"></div>
+
+          <div class="receipt-summary">
+            <div class="receipt-discount-row">
+              <span>Ecosystem Discount (10%)</span>
+              <span id="receipt-discount">−PKR 0</span>
+            </div>
+            <div class="receipt-total">
+              <span class="receipt-total-label">Total Est.</span>
+              <span class="receipt-total-price" id="receipt-total-price">PKR 0</span>
+            </div>
+          </div>
+
+          <button class="btn btn-gold" style="width:100%;" id="btn-lock-quote">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Lock In Quote
+          </button>
+
+          <p class="receipt-footer-text">Estimates based on average market rates. Final pricing confirmed by matched vendors within 2 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3. SERVICE CATEGORIES
+       ============================================================ -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div class="eyebrow"><span class="eyebrow-dot"></span>The Ecosystem</div>
+        <h2 class="section-title">Every Service. <em>One Platform.</em></h2>
+        <p class="section-sub">Connect directly with certified professionals across every dimension of event planning.</p>
+      </div>
+
+      <div class="categories-grid">
+        <div class="category-card" data-reveal data-delay="100" onclick="location.href='#venues'">
+          <div class="category-icon-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+          <h4>Venues</h4><span class="category-count">124 Available</span>
+        </div>
+        <div class="category-card" data-reveal data-delay="150">
+          <div class="category-icon-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+          <h4>Catering</h4><span class="category-count">85 Caterers</span>
+        </div>
+        <div class="category-card" data-reveal data-delay="200" onclick="location.href='#vendors'">
+          <div class="category-icon-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+          <h4>Photography</h4><span class="category-count">142 Artists</span>
+        </div>
+        <div class="category-card" data-reveal data-delay="250">
+          <div class="category-icon-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+          <h4>Videography</h4><span class="category-count">94 Studios</span>
+        </div>
+        <div class="category-card" data-reveal data-delay="300">
+          <div class="category-icon-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h4>Decoration</h4><span class="category-count">112 Artisans</span>
+        </div>
+        <div class="category-card" data-reveal data-delay="350">
+          <div class="category-icon-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="2"/><circle cx="16" cy="16" r="2"/><line x1="3" y1="12" x2="21" y2="12"/></svg></div>
+          <h4>DJs & Sound</h4><span class="category-count">48 Acts</span>
+        </div>
+        <div class="category-card" data-reveal data-delay="400">
+          <div class="category-icon-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <h4>Entertainment</h4><span class="category-count">65 Performers</span>
+        </div>
+        <div class="category-card" data-reveal data-delay="450">
+          <div class="category-icon-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><line x1="16" y1="8" x2="20" y2="8"/><line x1="16" y1="12" x2="23" y2="12"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="12.5" cy="18.5" r="2.5"/></svg></div>
+          <h4>Luxury Transport</h4><span class="category-count">32 Fleets</span>
+        </div>
+        <div class="category-card" data-reveal data-delay="500">
+          <div class="category-icon-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg></div>
+          <h4>Beauty Salons</h4><span class="category-count">56 Parlors</span>
+        </div>
+        <div class="category-card" data-reveal data-delay="550">
+          <div class="category-icon-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+          <h4>Corporate Events</h4><span class="category-count">40 Partners</span>
+        </div>
+        <div class="category-card" data-reveal data-delay="600">
+          <div class="category-icon-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
+          <h4>Exhibitions</h4><span class="category-count">24 Curators</span>
+        </div>
+        <div class="category-card category-card--blue" data-reveal data-delay="650" onclick="location.href='#digital-displays'">
+          <div class="category-icon-box category-icon-box--blue"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><rect x="5" y="6" width="4" height="3" rx="0.5"/><rect x="10" y="6" width="9" height="3" rx="0.5"/><rect x="5" y="11" width="14" height="2" rx="0.5"/></svg></div>
+          <h4>Digital Displays</h4><span class="category-count">36 Providers</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3b. DIGITAL DISPLAY SOLUTIONS — CTA SECTION
+       ============================================================ -->
+  <section class="digital-displays" id="digital-displays">
+    <div class="container">
+      <div class="dd-inner">
+
+        <!-- Left: copy -->
+        <div class="dd-content" data-reveal>
+          <div class="eyebrow light"><span class="eyebrow-dot"></span>Visual Tech for Events</div>
+          <h2 class="dd-headline">Make Every Moment<br><span class="dd-headline-accent">Unmissable.</span></h2>
+          <p class="dd-sub">Transform any event space with cutting-edge LED walls, outdoor digital hoardings, indoor displays, and custom-branded video towers — all sourced and installed by NEXUS-verified AV specialists.</p>
+
+          <div class="dd-features">
+            <div class="dd-feature">
+              <div class="dd-feat-icon">🖥</div>
+              <div>
+                <strong>Indoor LED Walls</strong>
+                <span>P1.5 – P4 pixel pitch, any size, full HD content loop</span>
+              </div>
+            </div>
+            <div class="dd-feature">
+              <div class="dd-feat-icon">📺</div>
+              <div>
+                <strong>Outdoor Digital Hoardings</strong>
+                <span>Weatherproof, 10,000+ nits brightness, brand-ready</span>
+              </div>
+            </div>
+            <div class="dd-feature">
+              <div class="dd-feat-icon">🎞</div>
+              <div>
+                <strong>Custom Video Mapping</strong>
+                <span>360° projection mapping on stages, facades &amp; ceilings</span>
+              </div>
+            </div>
+            <div class="dd-feature">
+              <div class="dd-feat-icon">📡</div>
+              <div>
+                <strong>Live Streaming Screens</strong>
+                <span>Real-time feed displays for large-audience events</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dd-cta-group">
+            <button class="btn btn-blue btn-lg" onclick="openVendorModal()">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              Get a Display Quote
+            </button>
+            <a href="#budget-builder" class="btn btn-ghost-dark">
+              Add to My Event Budget
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Display showcase cards -->
+        <div class="dd-showcase" data-reveal="right">
+          <div class="dd-screen-card dd-screen-card--main">
+            <div class="dd-screen-preview">
+              <div class="dd-pixel-grid"></div>
+              <div class="dd-screen-overlay">
+                <span class="dd-screen-label">P2.5 Indoor LED Wall</span>
+                <span class="dd-screen-res">4K · Up to 10m × 4m</span>
+              </div>
+            </div>
+            <div class="dd-screen-meta">
+              <div>
+                <div class="dd-screen-name">Apex Visual Systems</div>
+                <div class="dd-screen-loc">📍 Lahore · Islamabad · Karachi</div>
+              </div>
+              <span class="badge badge-blue">★ Verified</span>
+            </div>
+          </div>
+
+          <div class="dd-mini-cards">
+            <div class="dd-mini-card">
+              <div class="dd-mini-icon">🖥</div>
+              <div class="dd-mini-label">Indoor LED</div>
+              <div class="dd-mini-price">From PKR 35K/day</div>
+            </div>
+            <div class="dd-mini-card">
+              <div class="dd-mini-icon">📺</div>
+              <div class="dd-mini-label">Outdoor Hoarding</div>
+              <div class="dd-mini-price">From PKR 55K/day</div>
+            </div>
+            <div class="dd-mini-card">
+              <div class="dd-mini-icon">🎞</div>
+              <div class="dd-mini-label">Video Mapping</div>
+              <div class="dd-mini-price">From PKR 80K/event</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. FEATURED VENUES CAROUSEL
+       ============================================================ -->
+  <section class="venues" id="venues">
+    <div class="container">
+      <div class="venues-carousel-header">
+        <div class="section-header" style="text-align:left; margin:0;" data-reveal>
+          <div class="eyebrow"><span class="eyebrow-dot"></span>Elite Locations</div>
+          <h2 class="section-title">Featured <em>Venues</em></h2>
+          <p class="section-sub" style="margin:0; text-align:left;">Hand-curated luxury marquees, gardens, and 5-star hotel banquets.</p>
+        </div>
+        <div class="carousel-nav-buttons" data-reveal="right">
+          <button class="carousel-btn" id="carousel-prev" aria-label="Previous">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          </button>
+          <button class="carousel-btn" id="carousel-next" aria-label="Next">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="carousel-viewport" id="venues-carousel">
+
+        <!-- Venue 1 -->
+        <div class="venue-card">
+          <div class="venue-card-media">
+            <img src="assets/venue-1.jpg" alt="The Royal Crown Marquee">
+            <span class="venue-badge-overlay available">Available Dec '26</span>
+          </div>
+          <div class="venue-card-content">
+            <div class="venue-meta">
+              <span class="venue-type">Luxury Marquee</span>
+              <div class="venue-rating"><svg class="star-icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> 4.9</div>
+            </div>
+            <h3 class="venue-title">The Royal Crown Marquee</h3>
+            <p class="venue-location">📍 E-11, Islamabad</p>
+            <div class="venue-specs">
+              <div class="venue-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> 300–800 Guests</div>
+              <div class="venue-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg> Valet Parking</div>
+            </div>
+            <div class="venue-footer">
+              <div class="venue-price">From <span>PKR 1,800</span>/Guest</div>
+              <button class="btn btn-outline-emerald btn-sm" onclick="openQuickQuote('The Royal Crown Marquee', 1800)">Quick Quote</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Venue 2 -->
+        <div class="venue-card">
+          <div class="venue-card-media">
+            <img src="assets/venue-2.jpg" alt="Mughal-e-Azam Grand Ballroom">
+            <span class="venue-badge-overlay">Booking Fast</span>
+          </div>
+          <div class="venue-card-content">
+            <div class="venue-meta">
+              <span class="venue-type">Ballroom</span>
+              <div class="venue-rating"><svg class="star-icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> 4.8</div>
+            </div>
+            <h3 class="venue-title">Mughal-e-Azam Grand Ballroom</h3>
+            <p class="venue-location">📍 Gulberg III, Lahore</p>
+            <div class="venue-specs">
+              <div class="venue-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> 200–600 Guests</div>
+              <div class="venue-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg> Full AC</div>
+            </div>
+            <div class="venue-footer">
+              <div class="venue-price">From <span>PKR 2,200</span>/Guest</div>
+              <button class="btn btn-outline-emerald btn-sm" onclick="openQuickQuote('Mughal-e-Azam Grand Ballroom', 2200)">Quick Quote</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Venue 3 -->
+        <div class="venue-card">
+          <div class="venue-card-media">
+            <img src="assets/venue-3.jpg" alt="DHA Golf Club Premium Lawn">
+            <span class="venue-badge-overlay available">Available Nov '26</span>
+          </div>
+          <div class="venue-card-content">
+            <div class="venue-meta">
+              <span class="venue-type">Outdoor Garden</span>
+              <div class="venue-rating"><svg class="star-icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> 5.0</div>
+            </div>
+            <h3 class="venue-title">DHA Golf Club Premium Lawn</h3>
+            <p class="venue-location">📍 Phase VIII, DHA Karachi</p>
+            <div class="venue-specs">
+              <div class="venue-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg> 400–1500 Guests</div>
+              <div class="venue-spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/></svg> Ocean View</div>
+            </div>
+            <div class="venue-footer">
+              <div class="venue-price">From <span>PKR 3,500</span>/Guest</div>
+              <button class="btn btn-outline-emerald btn-sm" onclick="openQuickQuote('DHA Golf Club Premium Lawn', 3500)">Quick Quote</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. FEATURED VENDORS
+       ============================================================ -->
+  <section class="vendors" id="vendors">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Elite Talents</div>
+        <h2 class="section-title">Verified <em>Vendors</em></h2>
+        <p class="section-sub">Background-checked, portfolio-reviewed professionals with proven track records across Pakistan.</p>
+      </div>
+
+      <div class="vendors-grid">
+
+        <!-- Vendor 1 -->
+        <div class="vendor-card" data-reveal data-delay="100">
+          <div class="vendor-portfolio-preview">
+            <img src="assets/vendor-1.jpg" alt="Tariq S. Fine Art Photography">
+            <div class="vendor-badge-top"><span class="badge badge-gold">★ Elite Verified</span></div>
+            <img src="assets/vendor-1.jpg" class="vendor-avatar" alt="Tariq S.">
+          </div>
+          <div class="vendor-content">
+            <span class="vendor-category">Photography</span>
+            <h3 class="vendor-name">Tariq S. Fine-Art Studio</h3>
+            <div class="vendor-meta-stats">
+              <div class="vendor-stat"><span>Rating</span><strong>4.95 ⭐ (148)</strong></div>
+              <div class="vendor-stat"><span>Response</span><strong class="fast">⚡ &lt;15 mins</strong></div>
+            </div>
+            <div class="vendor-footer">
+              <div class="vendor-price-tag">Starts at<span class="price">PKR 95,000</span></div>
+              <button class="btn btn-outline-emerald btn-sm" onclick="openQuickQuote('Tariq S. Fine-Art Studio', 95000)">View Portfolio</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vendor 2 -->
+        <div class="vendor-card" data-reveal data-delay="200">
+          <div class="vendor-portfolio-preview">
+            <img src="assets/vendor-2.jpg" alt="Hina Jalal Signature Decor">
+            <div class="vendor-badge-top"><span class="badge badge-gold">★ Elite Verified</span></div>
+            <img src="assets/vendor-2.jpg" class="vendor-avatar" alt="Hina Jalal">
+          </div>
+          <div class="vendor-content">
+            <span class="vendor-category">Stage Decoration</span>
+            <h3 class="vendor-name">Hina Jalal Signature Decor</h3>
+            <div class="vendor-meta-stats">
+              <div class="vendor-stat"><span>Rating</span><strong>4.90 ⭐ (98)</strong></div>
+              <div class="vendor-stat"><span>Response</span><strong class="fast">⚡ &lt;30 mins</strong></div>
+            </div>
+            <div class="vendor-footer">
+              <div class="vendor-price-tag">Starts at<span class="price">PKR 120,000</span></div>
+              <button class="btn btn-outline-emerald btn-sm" onclick="openQuickQuote('Hina Jalal Signature Decor', 120000)">View Portfolio</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vendor 3 -->
+        <div class="vendor-card" data-reveal data-delay="300">
+          <div class="vendor-portfolio-preview">
+            <img src="assets/vendor-3.jpg" alt="Kitchen Concierge Catering">
+            <div class="vendor-badge-top"><span class="badge badge-emerald">✓ Verified Partner</span></div>
+            <img src="assets/vendor-3.jpg" class="vendor-avatar" alt="Kitchen Concierge">
+          </div>
+          <div class="vendor-content">
+            <span class="vendor-category">Catering</span>
+            <h3 class="vendor-name">Kitchen Concierge Co.</h3>
+            <div class="vendor-meta-stats">
+              <div class="vendor-stat"><span>Rating</span><strong>4.82 ⭐ (320)</strong></div>
+              <div class="vendor-stat"><span>Response</span><strong>⏱ &lt;1 hour</strong></div>
+            </div>
+            <div class="vendor-footer">
+              <div class="vendor-price-tag">Starts at<span class="price">PKR 1,500/Head</span></div>
+              <button class="btn btn-outline-emerald btn-sm" onclick="openQuickQuote('Kitchen Concierge Co.', 1500)">View Menu</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. HOW NEXUS WORKS
+       ============================================================ -->
+  <section class="how-works" id="how-works">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div class="eyebrow light"><span class="eyebrow-dot"></span>Simplifying Logistics</div>
+        <h2 class="section-title" style="color:#fff;">How <em>Nexus Works</em></h2>
+        <p class="section-sub" style="color:rgba(255,255,255,0.5);">Concierge-level event coordination in five elegant digital stages.</p>
+      </div>
+
+      <div class="how-works-steps">
+        <div class="step-card" data-reveal data-delay="100">
+          <div class="step-number">1</div>
+          <div class="step-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+          <h4>Plan</h4>
+          <p>Define your event type, guest count, city, and budget using our AI-powered calculator.</p>
+        </div>
+        <div class="step-card" data-reveal data-delay="200">
+          <div class="step-number">2</div>
+          <div class="step-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></svg></div>
+          <h4>Compare</h4>
+          <p>Instantly browse matched venues and vendors ranked by availability, reviews, and budget fit.</p>
+        </div>
+        <div class="step-card" data-reveal data-delay="300">
+          <div class="step-number">3</div>
+          <div class="step-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
+          <h4>Customize</h4>
+          <p>Fine-tune florals, menus, cinematic deliverables, and decor themes with each vendor directly.</p>
+        </div>
+        <div class="step-card" data-reveal data-delay="400">
+          <div class="step-number">4</div>
+          <div class="step-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <h4>Book Securely</h4>
+          <p>Approve digital proposals and deposit via encrypted escrow — funds held until delivery confirmed.</p>
+        </div>
+        <div class="step-card" data-reveal data-delay="500">
+          <div class="step-number">5</div>
+          <div class="step-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+          <h4>Celebrate</h4>
+          <p>Arrive stress-free. NEXUS coordinates vendor timelines automatically on the day of your event.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       7. EVENT PACKAGES
+       ============================================================ -->
+  <section class="packages" id="packages">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Pre-Engineered Bundles</div>
+        <h2 class="section-title">Popular <em>Packages</em></h2>
+        <p class="section-sub">Pre-negotiated all-inclusive event packages built by elite planners — saving up to 20% versus individual booking.</p>
+      </div>
+
+      <div class="tab-switcher">
+        <button class="tab-btn active" data-tab="tab-wedding">Wedding / Barat</button>
+        <button class="tab-btn" data-tab="tab-mehndi">Mehndi / Mayun</button>
+        <button class="tab-btn" data-tab="tab-corporate">Corporate Gala</button>
+        <button class="tab-btn" data-tab="tab-birthday">Birthday</button>
+      </div>
+
+      <div class="tab-content">
+
+        <!-- Wedding -->
+        <div class="tab-pane active" id="tab-wedding">
+          <div class="package-card" data-reveal data-delay="100">
+            <div class="package-card-header">
+              <h3 class="package-name">Silver Shehnaai</h3>
+              <div class="package-price"><span class="price">PKR 4.5L</span> <span class="term">/ 250 Guests</span></div>
+            </div>
+            <ul class="package-features">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Silver Marquee Venue</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Traditional Catering (1-Dish)</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Portrait Photography</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Standard Stage Floral</li>
+            </ul>
+            <button class="btn btn-outline-emerald" onclick="loadPackagePreset('wedding',250,800,1200,['photography','decor'])">Configure Preset</button>
+          </div>
+
+          <div class="package-card featured" data-reveal data-delay="200">
+            <span class="package-featured-tag">Best Value</span>
+            <div class="package-card-header">
+              <h3 class="package-name">Gold Heritage</h3>
+              <div class="package-price"><span class="price">PKR 9.5L</span> <span class="term">/ 300 Guests</span></div>
+            </div>
+            <ul class="package-features">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Gold Premium Marquee</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Deluxe Buffet (3-Dish)</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Photo & Video Combo</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Royal Stage Backdrop</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Sound System & DJ</li>
+            </ul>
+            <button class="btn btn-primary" onclick="loadPackagePreset('wedding',300,1500,1800,['photography','decor','dj','videography'])">Configure Preset</button>
+          </div>
+
+          <div class="package-card" data-reveal data-delay="300">
+            <div class="package-card-header">
+              <h3 class="package-name">Kohinoor Imperial</h3>
+              <div class="package-price"><span class="price">PKR 21L</span> <span class="term">/ 400 Guests</span></div>
+            </div>
+            <ul class="package-features">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> 5-Star Luxury Banquet</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Imperial Live Kitchen</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Fine-Art Photo & Film</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Designer Stage & Lighting</li>
+            </ul>
+            <button class="btn btn-outline-emerald" onclick="loadPackagePreset('wedding',400,2800,3000,['photography','decor','videography'])">Configure Preset</button>
+          </div>
+        </div>
+
+        <!-- Mehndi -->
+        <div class="tab-pane" id="tab-mehndi">
+          <div class="package-card" data-reveal data-delay="100">
+            <div class="package-card-header"><h3 class="package-name">Dholak Basic</h3><div class="package-price"><span class="price">PKR 2.8L</span><span class="term"> / 150 Guests</span></div></div>
+            <ul class="package-features">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Open Air Garden Venue</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> One-Dish Catering</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Portrait Photographer (3 hrs)</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Marigold Floral Backdrop</li>
+            </ul>
+            <button class="btn btn-outline-emerald" onclick="loadPackagePreset('mehndi',150,800,1200,['photography','decor'])">Configure Preset</button>
+          </div>
+          <div class="package-card featured" data-reveal data-delay="200">
+            <span class="package-featured-tag">Mehndi Star</span>
+            <div class="package-card-header"><h3 class="package-name">Rung-Ja Utsav</h3><div class="package-price"><span class="price">PKR 5.2L</span><span class="term"> / 200 Guests</span></div></div>
+            <ul class="package-features">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Indoor Elegant Marquee</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Deluxe Catering + Dessert</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Photo & Video Combo + DJ</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Heavy Floral Stage & Cushion Seating</li>
+            </ul>
+            <button class="btn btn-primary" onclick="loadPackagePreset('mehndi',200,1500,1800,['photography','decor','dj','videography'])">Configure Preset</button>
+          </div>
+          <div class="package-card" data-reveal data-delay="300">
+            <div class="package-card-header"><h3 class="package-name">Royal Mayun</h3><div class="package-price"><span class="price">PKR 10.5L</span><span class="term"> / 250 Guests</span></div></div>
+            <ul class="package-features">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> 5-Star Hotel Garden</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Live Stations & Mocktails</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Fine-Art Photography & Cinematics</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Elite Sound, Lighting & Stage</li>
+            </ul>
+            <button class="btn btn-outline-emerald" onclick="loadPackagePreset('mehndi',250,2800,3000,['photography','decor','dj','videography'])">Configure Preset</button>
+          </div>
+        </div>
+
+        <!-- Corporate -->
+        <div class="tab-pane" id="tab-corporate">
+          <div class="package-card" data-reveal data-delay="100">
+            <div class="package-card-header"><h3 class="package-name">SME Seminar</h3><div class="package-price"><span class="price">PKR 2.2L</span><span class="term"> / 100 Guests</span></div></div>
+            <ul class="package-features">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Hotel Seminar Room</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Hi-Tea Catering</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Projector & Screen</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Standard Sound & Mic</li>
+            </ul>
+            <button class="btn btn-outline-emerald" onclick="loadPackagePreset('corporate',100,800,1200,['dj'])">Configure Preset</button>
+          </div>
+          <div class="package-card featured" data-reveal data-delay="200">
+            <span class="package-featured-tag">Most Popular</span>
+            <div class="package-card-header"><h3 class="package-name">Enterprise Gala</h3><div class="package-price"><span class="price">PKR 7.8L</span><span class="term"> / 200 Guests</span></div></div>
+            <ul class="package-features">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> 5-Star Hotel Banquet</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Premium Multi-Cuisine Dinner</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Event Photography & Reels</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> LED Backdrop, Truss & Sound</li>
+            </ul>
+            <button class="btn btn-primary" onclick="loadPackagePreset('corporate',200,1500,1800,['photography','decor','dj'])">Configure Preset</button>
+          </div>
+          <div class="package-card" data-reveal data-delay="300">
+            <div class="package-card-header"><h3 class="package-name">Annual Summit</h3><div class="package-price"><span class="price">PKR 18.5L</span><span class="term"> / 350 Guests</span></div></div>
+            <ul class="package-features">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Convention Centre Hall</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Executive Fine-Dining Buffet</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Video Live Stream Crew</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Custom Branding Stage & Carpeting</li>
+            </ul>
+            <button class="btn btn-outline-emerald" onclick="loadPackagePreset('corporate',350,2800,3000,['photography','decor','dj','videography'])">Configure Preset</button>
+          </div>
+        </div>
+
+        <!-- Birthday -->
+        <div class="tab-pane" id="tab-birthday">
+          <div class="package-card" data-reveal data-delay="100">
+            <div class="package-card-header"><h3 class="package-name">Bash Basic</h3><div class="package-price"><span class="price">PKR 1.2L</span><span class="term"> / 50 Guests</span></div></div>
+            <ul class="package-features">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Small Party Hall / Cafe</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Fast-Food Catering Platter</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Birthday Banner & Balloons</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Standard Photographer</li>
+            </ul>
+            <button class="btn btn-outline-emerald" onclick="loadPackagePreset('birthday',50,800,1200,['photography','decor'])">Configure Preset</button>
+          </div>
+          <div class="package-card featured" data-reveal data-delay="200">
+            <span class="package-featured-tag">Top Selected</span>
+            <div class="package-card-header"><h3 class="package-name">Dream Theme Gala</h3><div class="package-price"><span class="price">PKR 3.4L</span><span class="term"> / 100 Guests</span></div></div>
+            <ul class="package-features">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Exclusive Poolside Lawn</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Premium Buffet (2-Dishes)</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Custom Thematic Decor</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Photography & Sound DJ Combo</li>
+            </ul>
+            <button class="btn btn-primary" onclick="loadPackagePreset('birthday',100,1500,1800,['photography','decor','dj'])">Configure Preset</button>
+          </div>
+          <div class="package-card" data-reveal data-delay="300">
+            <div class="package-card-header"><h3 class="package-name">Milestone Jubilee</h3><div class="package-price"><span class="price">PKR 6.5L</span><span class="term"> / 150 Guests</span></div></div>
+            <ul class="package-features">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Hotel Ballroom Banquet</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Multi-Cuisine Dinner Buffet</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Full Photo & Cinema Studio</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Extravagant Decor & Entertainment</li>
+            </ul>
+            <button class="btn btn-outline-emerald" onclick="loadPackagePreset('birthday',150,2800,3000,['photography','decor','dj','videography'])">Configure Preset</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       8. METRICS — DARK BOLD SECTION
+       ============================================================ -->
+  <section class="metrics" id="metrics">
+    <div class="container">
+      <div class="metrics-grid">
+        <div class="metric-card" data-reveal data-delay="100">
+          <span class="metric-icon">🤝</span>
+          <span class="metric-number" data-target="1500">0</span>
+          <span class="metric-title">Verified Vendors</span>
+        </div>
+        <div class="metric-card" data-reveal data-delay="200">
+          <span class="metric-icon">🏛</span>
+          <span class="metric-number" data-target="240">0</span>
+          <span class="metric-title">Premium Venues</span>
+        </div>
+        <div class="metric-card" data-reveal data-delay="300">
+          <span class="metric-icon">🎊</span>
+          <span class="metric-number" data-target="18000">0</span>
+          <span class="metric-title">Events Planned</span>
+        </div>
+        <div class="metric-card" data-reveal data-delay="400">
+          <span class="metric-icon">📍</span>
+          <span class="metric-number" data-target="12">0</span>
+          <span class="metric-title">Cities Served</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       9. TESTIMONIALS
+       ============================================================ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Client Stories</div>
+        <h2 class="section-title">What <em>Clients Say</em></h2>
+        <p class="section-sub">Thousands of families and companies across Pakistan trust NEXUS for their most important moments.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card" data-reveal data-delay="100">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">"Planning a wedding from Dubai was incredibly stressful until I found NEXUS. I booked the Serena Banquet, decor, and photography in 10 minutes. Everything was perfectly synchronized on the day."</p>
+          <div class="testimonial-user">
+            <img src="assets/vendor-1.jpg" class="testimonial-avatar" alt="Ayesha K.">
+            <div class="testimonial-user-info">
+              <h5>Ayesha &amp; Salman</h5>
+              <p>Wedding in Islamabad</p>
+              <button class="video-testimonial-btn" onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ')">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                Watch Their Story
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-reveal data-delay="200">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">"Our annual corporate dinner for 300 staff in Lahore was planned entirely on NEXUS. The live budget updates gave us immediate clarity for finance approvals. Outstanding execution."</p>
+          <div class="testimonial-user">
+            <img src="assets/vendor-2.jpg" class="testimonial-avatar" alt="Zia M.">
+            <div class="testimonial-user-info">
+              <h5>Zia Mehdi</h5>
+              <p>Director, Techlogix Lahore</p>
+              <button class="video-testimonial-btn" onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ')">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                Watch Their Story
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-reveal data-delay="300">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-quote">"The budget builder is a game changer. I customized a birthday party by toggling caterers and photo packages live. Extremely visual, helpful, and totally recommended for everyone!"</p>
+          <div class="testimonial-user">
+            <img src="assets/vendor-3.jpg" class="testimonial-avatar" alt="Fatima R.">
+            <div class="testimonial-user-info">
+              <h5>Fatima Riaz</h5>
+              <p>Birthday Party in Karachi</p>
+              <button class="video-testimonial-btn" onclick="openVideoModal('https://www.youtube.com/embed/dQw4w9WgXcQ')">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                Watch Their Story
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       10. VENDOR RECRUITMENT
+       ============================================================ -->
+  <section class="vendor-recruit" id="vendor-recruit">
+    <div class="container">
+      <div class="recruit-banner" data-reveal>
+        <div class="recruit-content">
+          <div class="eyebrow light" style="margin-bottom:16px;"><span class="eyebrow-dot"></span>For Vendors</div>
+          <h3>Grow Your Event Business with NEXUS</h3>
+          <p>Register your venue, catering company, photography studio, or decor service. Get verified leads, digital proposals, and escrow-secured payments directly from clients nationwide.</p>
+        </div>
+        <button class="btn btn-gold btn-lg" id="btn-vendor-register" onclick="openVendorModal()">
+          Register as Vendor
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       11. DOWNLOAD APP
+       ============================================================ -->
+  <section class="download-app" id="download-app">
+    <div class="container">
+      <div class="download-grid">
+        <div class="download-content" data-reveal>
+          <div class="eyebrow"><span class="eyebrow-dot"></span>Nexus Mobile App</div>
+          <h2>Your Concierge.<br><span class="text-gradient-emerald">In Your Pocket.</span></h2>
+          <p>Download Pakistan's most advanced event concierge app. Chat with vendors, track milestones, manage RSVPs, and approve invoices on the go.</p>
+
+          <div class="app-features-list">
+            <div class="app-feature-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Live chat with suppliers</div>
+            <div class="app-feature-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Interactive guest seat chart</div>
+            <div class="app-feature-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> Real-time RSVP manager</div>
+          </div>
+
+          <div class="download-actions-qr">
+            <div class="app-store-buttons">
+              <a href="#" class="app-btn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 0 1 10 10"/><path d="M8 10l4-4 4 4"/><line x1="12" y1="6" x2="12" y2="18"/></svg>
+                <div class="app-btn-text"><span>Download on the</span><strong>App Store</strong></div>
+              </a>
+              <a href="#" class="app-btn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                <div class="app-btn-text"><span>Get it on</span><strong>Google Play</strong></div>
+              </a>
+            </div>
+            <div class="qr-code-box">
+              <img src="assets/qr-code.png" alt="Scan to download NEXUS app" id="qr-code-image">
+              <span>Scan to<br>Download</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-mockup-wrapper" data-reveal="right">
+          <div class="phone-mockup">
+            <div class="phone-camera"></div>
+            <img src="assets/app-mockup.png" class="phone-screen" alt="NEXUS App Interface" id="app-mockup-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       12. MEGA FOOTER
+       ============================================================ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#" class="logo" style="color:#fff; display:inline-block; margin-bottom:20px;">NEXUS<span>.</span></a>
+          <p>Pakistan's most intelligent event planning and vendor marketplace platform — connecting clients with elite venues and professional services nationwide.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+            <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Services</h5>
+          <nav class="footer-links">
+            <a href="#venues">Wedding Venues</a>
+            <a href="#categories">Event Catering</a>
+            <a href="#vendors">Photography &amp; Film</a>
+            <a href="#categories">Stage Decoration</a>
+            <a href="#categories">Sound &amp; DJ Services</a>
+            <a href="#categories">Beauty &amp; Makeup</a>
+          </nav>
+        </div>
+
+        <div class="footer-col">
+          <h5>Cities</h5>
+          <nav class="footer-links">
+            <a href="#">Islamabad</a>
+            <a href="#">Lahore</a>
+            <a href="#">Karachi</a>
+            <a href="#">Rawalpindi</a>
+            <a href="#">Peshawar</a>
+            <a href="#">Faisalabad</a>
+          </nav>
+        </div>
+
+        <div class="footer-col footer-newsletter">
+          <h5>Newsletter</h5>
+          <p>Get luxury planning guides, trending decor ideas, and exclusive NEXUS offers.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+            <input type="email" placeholder="Your email address" required aria-label="Newsletter Email">
+            <button type="submit" aria-label="Subscribe">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 NEXUS Event Ecosystem. All rights reserved. Registered under SECP Pakistan.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+          <a href="#">Escrow Agreement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       FLOATING STICKY QUOTE SUMMARY
+       ============================================================ -->
+  <div class="sticky-quote-summary hidden" id="floating-quote-summary">
+    <div class="sticky-details">
+      <h6>My Event Estimate</h6>
+      <div class="price" id="floating-total-price">PKR 0</div>
+    </div>
+    <a href="#budget-builder" class="btn btn-gold btn-sm" id="floating-btn-lock">Lock Quote</a>
+  </div>
+
+  <!-- ============================================================
+       MODALS
+       ============================================================ -->
+  <div class="modal-backdrop" id="video-modal" onclick="closeVideoModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <button class="modal-close-btn" onclick="closeVideoModal()">✕</button>
+      <div class="video-container">
+        <iframe id="video-iframe" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="vendor-modal" onclick="closeVendorModal()">
+    <div class="modal-content" onclick="event.stopPropagation()" style="padding:44px; max-width:500px;">
+      <button class="modal-close-btn" onclick="closeVendorModal()">✕</button>
+      <div class="eyebrow" style="margin-bottom:12px;"><span class="eyebrow-dot"></span>Vendor Portal</div>
+      <h3 style="font-size:1.5rem; font-weight:900; margin-bottom:8px; letter-spacing:-0.02em;">Join the Ecosystem</h3>
+      <p style="font-size:0.875rem; color:#6B7280; margin-bottom:28px; line-height:1.6;">Register your business and reach premium clients nationwide with verified leads and escrow-secured payments.</p>
+
+      <form onsubmit="event.preventDefault(); alert('Registration submitted! Our verification team will contact you within 24 hours.'); closeVendorModal();" style="display:flex; flex-direction:column; gap:16px;">
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <label style="font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:#374151;" for="vendor-business-name">Business Name</label>
+          <input type="text" id="vendor-business-name" required style="padding:13px 16px;border:1.5px solid #E5E7EB;border-radius:12px;font-family:inherit;font-size:0.9rem;color:#1F2937;outline:none;transition:border-color 0.2s;" placeholder="e.g. Royal Caterers Lahore">
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <label style="font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:#374151;" for="vendor-service-category">Service Category</label>
+          <select id="vendor-service-category" style="padding:13px 16px;border:1.5px solid #E5E7EB;border-radius:12px;font-family:inherit;font-size:0.9rem;color:#1F2937;outline:none;">
+            <option>Venues &amp; Marquees</option>
+            <option>Catering &amp; Dining</option>
+            <option>Photography &amp; Cinematic Film</option>
+            <option>Stage Decoration &amp; Lighting</option>
+            <option>DJ &amp; Entertainment</option>
+            <option>Beauty &amp; Makeup</option>
+          </select>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <label style="font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;color:#374151;" for="vendor-phone">WhatsApp Number</label>
+          <input type="tel" id="vendor-phone" required style="padding:13px 16px;border:1.5px solid #E5E7EB;border-radius:12px;font-family:inherit;font-size:0.9rem;color:#1F2937;outline:none;" placeholder="+92 300 1234567">
+        </div>
+        <button type="submit" class="btn btn-primary" style="margin-top:8px;">Submit Business Profile</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="app.js"></script>
+  <script src="agent.js"></script>
+
+</body>
+</html>
